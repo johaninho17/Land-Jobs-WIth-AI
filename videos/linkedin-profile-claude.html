@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn Profile Prompts | Land Jobs with AI</title>
+<meta name="description" content="The exact Claude prompts from the video I Let Claude AI Fix My LinkedIn Profile (Before and After): score your profile, find your numbers, and rescore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23C8643F'/><text x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23FFFDF9' text-anchor='middle'>JY</text></svg>">
+<style>
+  :root{--paper:#F5F0E8;--card:#FFFDF9;--ink:#1F1C19;--brown:#6B5544;--sand:#E6DACA;--clay:#C8643F;--clay-dark:#A9512F;--do:#4A7F55}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Manrope,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--paper);
+    background-image:radial-gradient(var(--sand) 1.2px,transparent 1.2px);background-size:22px 22px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:12px}
+  .brand{font-weight:800;font-size:18px;text-decoration:none}
+  .brand span{color:var(--clay)}
+  .nav-link{font-weight:700;font-size:15px;text-decoration:none;color:var(--brown);border:1.5px solid var(--sand);background:var(--card);padding:8px 14px;border-radius:999px;white-space:nowrap}
+  .nav-link:hover{border-color:var(--clay);color:var(--clay)}
+  header{padding:32px 0 24px}
+  .eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--clay);background:var(--card);border:1.5px solid var(--sand);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(30px,4.6vw,46px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+  h1 em{font-style:normal;color:var(--clay)}
+  .lede{font-size:18px;color:var(--brown)}
+  .score{display:flex;align-items:center;gap:14px;margin-top:22px;font-weight:800;font-size:20px}
+  .score b{font-size:34px}
+  .score .after{color:var(--clay)}
+  .steps{display:flex;flex-direction:column;gap:20px;padding:24px 0 48px}
+  .step{background:var(--card);border:1.5px solid var(--sand);border-radius:20px;padding:26px;position:relative;overflow:hidden}
+  .step::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--clay)}
+  .step-head{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+  .num{display:inline-flex;flex:none;width:34px;height:34px;border-radius:10px;align-items:center;justify-content:center;font-weight:800;color:var(--clay);background:var(--paper);border:1.5px solid var(--sand)}
+  .step h2{font-size:20px;font-weight:800}
+  .step p{color:var(--brown);font-size:15.5px;margin-bottom:14px}
+  .prompt{position:relative}
+  pre{white-space:pre-wrap;word-wrap:break-word;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;line-height:1.55;
+    background:var(--paper);border:1.5px solid var(--sand);border-radius:14px;padding:18px 18px 18px;color:var(--ink)}
+  .copy{font:inherit;font-weight:800;font-size:14px;padding:9px 14px;border:0;border-radius:10px;background:var(--clay);color:#FFFDF9;cursor:pointer;margin-top:10px}
+  .copy:hover{background:var(--clay-dark)}
+  .copy.done{background:var(--do)}
+  .tip{font-size:14px;color:var(--brown);margin-top:10px}
+  .tip strong{color:var(--ink)}
+  .cta{background:var(--card);border:1.5px solid var(--sand);border-radius:20px;padding:26px;margin-bottom:40px}
+  .cta h2{font-size:20px;font-weight:800;margin-bottom:6px}
+  .cta p{color:var(--brown);font-size:15.5px;margin-bottom:14px}
+  .btn{display:inline-block;font-weight:800;text-decoration:none;padding:13px 18px;border-radius:12px;background:var(--clay);color:#FFFDF9}
+  .btn:hover{background:var(--clay-dark)}
+  footer{padding:32px 0 48px;color:var(--brown);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1.5px solid var(--sand)}
+  footer a{color:var(--clay);font-weight:700;text-decoration:none}
+  @media (max-width:600px){.step,.cta{padding:20px}pre{font-size:13px;padding:14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="../">Johan Yamssi <span>|</span> Land Jobs with AI</a>
+    <a class="nav-link" href="https://www.youtube.com/@omni-johan" target="_blank" rel="noopener">YouTube ↗</a>
+  </nav>
+
+  <header>
+    <span class="eyebrow">Prompts from the video</span>
+    <h1>I Let Claude AI Fix My <em>LinkedIn Profile</em> (Before and After)</h1>
+    <p class="lede">The exact prompts I used. Open your LinkedIn profile, open Claude in Chrome, attach your resume, and paste them in order.</p>
+    <div class="score"><span>My score:</span> <b>46</b> <span aria-hidden="true">→</span> <b class="after">81</b></div>
+  </header>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-head"><span class="num">1</span><h2>Score your profile and get the rewrites</h2></div>
+      <p>Fill in your target role and location, attach your resume, and paste this on your LinkedIn profile page. Claude only reads. You make the changes yourself.</p>
+      <div class="prompt">
+<pre id="p1">I'm a [TARGET TITLE] looking for roles in [LOCATION]. My resume is attached.
+
+Read my whole LinkedIn profile on this page. Scroll to the bottom and open every "see more" so you see Experience and Skills in full. Take a screenshot of the top of the page so you can see my profile photo and banner.
+Don't change, click Save on, or post anything on LinkedIn. Only read.
+
+1. SCORE. Act as a technical recruiter hiring for my target role. Score my profile out of 100. Be strict and don't round up.
+- Headline (20): target title plus 2-3 keywords recruiters search for
+- About (20): first 2 lines say what I do, who for, and one proof point
+- Experience (25): results and numbers, wording recruiters search for
+- Skills (15): the right keywords, top 3 pinned
+- Searchability (10): job title, location, Open to Work, custom URL
+- Photo and banner (10): clear professional photo, a banner that says what I do
+Show a table with category, score, and a one-line reason, then the total.
+
+2. PHOTO AND BANNER. Describe what you see in each, rate it, and say exactly what to change.
+
+3. REWRITES, using only facts from my profile and resume:
+- 3 headline options, each under 220 characters
+- a new About section: first 2 lines carry it, under 150 words, plain first person
+- my 2 strongest Experience bullets for my current role, adding results from my resume that LinkedIn is missing
+- 10 skills I can honestly claim, with the 3 to pin at the top
+- the Open to Work settings to use so recruiters find me without my current employer seeing it
+
+4. PRIORITIES. List the 3 changes that would raise my score the most, in order.
+
+If a number or detail is missing, ask me. Don't guess or invent anything.</pre>
+        <button class="copy" data-target="p1">Copy prompt</button>
+      </div>
+      <p class="tip"><strong>No Claude in Chrome?</strong> On your LinkedIn profile click More → Save to PDF, then upload that PDF and your resume to a chat on claude.ai and use the same prompt.</p>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><span class="num">2</span><h2>No numbers on your resume? Let Claude interview you</h2></div>
+      <p>Numbers are where most profiles lose points. Paste this in the same chat and answer the questions. Honest estimates are fine.</p>
+      <div class="prompt">
+<pre id="p2">I don't have numbers on my resume. Interview me to find them.
+Ask me one question at a time about my current role and my older roles
+(customers, users, time saved, speed, scale, demos, deals, data size, team size).
+Accept honest estimates like "about" or "20+". Never make one up.
+When we're done, update the About section and bullets with them and rescore.</pre>
+        <button class="copy" data-target="p2">Copy prompt</button>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-head"><span class="num">3</span><h2>Save your changes, then rescore</h2></div>
+      <p>Paste the edits into LinkedIn and click Save yourself. Tip: turn off "Share profile updates with your network" first. Then open a <strong>new</strong> chat, so Claude isn't grading its own suggestions, and run prompt 1 again.</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <h2>Want more free Claude job-search tools?</h2>
+    <p>Get the AI Resume Builder and my other Claude skills, plus early access to Job Sensei, my AI job tool.</p>
+    <a class="btn" href="../#get">Get them free →</a>
+  </div>
+
+  <footer>
+    <span>© 2026 Johan Yamssi</span>
+    <span><a href="https://www.youtube.com/@omni-johan" target="_blank" rel="noopener">YouTube</a> · <a href="mailto:johanyamssi@gmail.com">johanyamssi@gmail.com</a></span>
+  </footer>
+</div>
+<script>
+  document.querySelectorAll(".copy").forEach(btn => {
+    btn.addEventListener("click", async () => {
+      const text = document.getElementById(btn.dataset.target).innerText;
+      try { await navigator.clipboard.writeText(text); }
+      catch (e) {
+        const r = document.createRange(); r.selectNodeContents(document.getElementById(btn.dataset.target));
+        const s = window.getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand("copy"); s.removeAllRanges();
+      }
+      btn.textContent = "Copied ✓"; btn.classList.add("done");
+      setTimeout(() => { btn.textContent = "Copy prompt"; btn.classList.remove("done"); }, 2000);
+    });
+  });
+</script>
+</body>
+</html>
