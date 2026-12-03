@@ -58,6 +58,31 @@
   .fine{font-size:13px;color:var(--brown);margin-top:12px}
   .msg{display:none;font-weight:700;color:var(--do);font-size:15px}
 
+  /* Kit embed: hide Kit's own header/copy/image and restyle to match the site */
+  .kit-embed{min-height:120px}
+  .kit-embed .formkit-form{background:transparent!important;border-radius:0!important;max-width:none!important;
+    box-shadow:none!important;font-family:inherit!important;padding:0!important;margin:0!important}
+  .kit-embed .formkit-form [data-style="full"]{display:block!important;padding:0!important}
+  .kit-embed .formkit-form{display:block!important;width:100%!important}
+  .kit-embed .formkit-column{padding:0!important;width:100%!important;max-width:none!important;flex:none!important}
+  .kit-embed .formkit-header,.kit-embed .formkit-content,.kit-embed .formkit-background,
+  .kit-embed .formkit-disclaimer,.kit-embed .formkit-powered-by-convertkit-container{display:none!important}
+  .kit-embed .formkit-fields{display:flex!important;flex-direction:column!important;gap:12px!important;margin:0!important}
+  .kit-embed .formkit-field,.kit-embed .formkit-submit{margin:0!important;flex:none!important;width:100%!important}
+  .kit-embed .formkit-input{font:inherit!important;font-size:16px!important;padding:14px 16px!important;
+    border:1.5px solid var(--sand)!important;border-radius:12px!important;background:#fff!important;
+    color:var(--ink)!important;width:100%!important;height:auto!important;line-height:1.4!important}
+  .kit-embed .formkit-input:focus{outline:none!important;border-color:var(--clay)!important;
+    box-shadow:0 0 0 3px rgba(200,100,63,.15)!important}
+  .kit-embed .formkit-submit{font:inherit!important;font-weight:800!important;font-size:16px!important;height:auto!important;
+    border-radius:12px!important;background:var(--clay)!important;color:#FFFDF9!important;padding:0!important}
+  .kit-embed .formkit-submit:hover{background:var(--clay-dark)!important}
+  .kit-embed .formkit-submit>span{padding:15px 18px!important;background:transparent!important}
+  .kit-embed .formkit-submit>span::after{content:" →"}
+  .kit-embed .formkit-alert-success{background:transparent!important;border:0!important;color:var(--do)!important;
+    font-weight:700!important;padding:0!important;margin:0!important;font-size:15px!important}
+  .kit-embed .formkit-alert-error{border-radius:12px!important}
+
   section{padding:64px 0}
   .section-head{max-width:640px;margin-bottom:32px}
   .section-head h2{font-size:clamp(28px,3.6vw,38px);font-weight:800;line-height:1.15;letter-spacing:-.01em;margin-bottom:10px}
@@ -116,12 +141,10 @@
     <div class="card" id="get">
       <h2>Get my free Claude job-search skills</h2>
       <p class="sub">The AI Resume Builder plus 3 more Claude skills I use to find and apply to jobs. Enter your email and I'll send them straight to your inbox.</p>
-      <form class="signup" novalidate>
-        <label class="sr" for="email1">Email address</label>
-        <input id="email1" type="email" name="email_address" placeholder="you@email.com" required autocomplete="email">
-        <button type="submit">Send it to me →</button>
-        <p class="msg">You're in! Check your inbox (and promotions tab) and confirm your email to get the download.</p>
-      </form>
+      <!-- Kit inline form (counts views + signups for conversion stats in Kit) -->
+      <div class="kit-embed">
+        <script async data-uid="903120eedf" src="https://johan-yamssi-land-jobs-with-ai.kit.com/903120eedf/index.js"></script>
+      </div>
       <p class="fine">Free. No spam. Unsubscribe anytime.</p>
     </div>
   </header>
@@ -213,10 +236,9 @@
 
 <script>
   // ── Kit setup ───────────────────────────────────────────────
-  // Paste your Kit form ID here (the number in your form's embed code,
-  // e.g. https://app.kit.com/forms/1234567/subscriptions → "1234567").
-  // Until it's set, the button opens an email to Johan instead.
-  const KIT_FORM_ID = "";
+  // Kit form ID (same form as the embed in the hero, uid 903120eedf).
+  // The bottom form posts here so its signups land in the same Kit form.
+  const KIT_FORM_ID = "10276640";
   const FALLBACK_EMAIL = "johanyamssi@gmail.com";
   // ────────────────────────────────────────────────────────────
 
